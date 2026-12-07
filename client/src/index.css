@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-frost font-sans text-slate-900 antialiased transition-colors duration-300 dark:bg-polar dark:text-slate-100;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-2xl border border-frost-border bg-frost-card transition-colors duration-300 dark:border-polar-border dark:bg-polar-card;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-aurora px-4 py-2.5 text-sm font-semibold text-polar transition hover:brightness-95 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-frost-border px-4 py-2.5 text-sm font-semibold text-slate-700 transition hover:bg-slate-100 active:scale-[0.98] dark:border-polar-border dark:text-slate-200 dark:hover:bg-polar-border/60;
+  }
+
+  .input {
+    @apply w-full rounded-xl border border-frost-border bg-transparent px-3.5 py-2.5 text-sm text-slate-900 outline-none transition placeholder:text-slate-400 focus:border-slate-400 focus:ring-2 focus:ring-aurora/30 dark:border-polar-border dark:text-slate-100 dark:focus:border-slate-500;
+  }
+}
+
+.dark .glow-line .recharts-area-curve {
+  filter: drop-shadow(0 0 6px rgba(61, 245, 166, 0.55));
+}
+
+.glow-line .recharts-area-curve {
+  filter: drop-shadow(0 0 4px rgba(61, 245, 166, 0.35));
+}
